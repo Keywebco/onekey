@@ -6,7 +6,7 @@ The landing page presents OneKey: $5.00, works like cash, never expires, no subs
 
 ## Live
 
-[https://keywebco.github.io/onekey/](https://keywebco.github.io/onekey/)
+[https://next-xus.net/onekey/](https://next-xus.net/onekey/)
 
 ## What's inside
 
@@ -19,4 +19,4 @@ Same input, same password — every time, on any device. There is no database to
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
